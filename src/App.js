@@ -5,7 +5,7 @@ function App() {
   const [text, setText] = useState("");
   const [todos, setTodos] = useState([]);
 
-  const API = "http://localhost:5000"; // change after deployment
+  const API = "/api"; // change after deployment
 
   useEffect(() => {
     axios.get(`${API}/todos`).then((res) => setTodos(res.data));
